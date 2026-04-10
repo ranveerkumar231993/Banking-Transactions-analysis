@@ -1,0 +1,1001 @@
+customer_id,customer_name,age,city,account_type
+CUST00001,Karan Verma,30,Kolkata,Current
+CUST00002,Neha Gupta,48,Mumbai,Savings
+CUST00003,Amit Sharma,57,Chennai,Savings
+CUST00004,Priya Verma,31,Chennai,Savings
+CUST00005,Amit Mehta,35,Chennai,Savings
+CUST00006,Karan Yadav,20,Hyderabad,Savings
+CUST00007,Vikas Sharma,21,Bangalore,Savings
+CUST00008,Anjali Gupta,34,New Delhi,Current
+CUST00009,Pooja Agarwal,41,Mumbai,Savings
+CUST00010,Neha Sharma,27,New Delhi,Current
+CUST00011,Anjali Mehta,56,Pune,Current
+CUST00012,Anjali Agarwal,44,Hyderabad,Current
+CUST00013,Sneha Yadav,45,Kolkata,Savings
+CUST00014,Neha Gupta,32,New Delhi,Current
+CUST00015,Amit Sharma,34,Pune,Current
+CUST00016,Rahul Mehta,41,Bangalore,Savings
+CUST00017,Amit Mehta,23,Pune,Current
+CUST00018,Amit Joshi,31,Pune,Current
+CUST00019,Karan Agarwal,46,Kolkata,Savings
+CUST00020,Priya Yadav,44,Bangalore,Current
+CUST00021,Karan Joshi,43,Mumbai,Current
+CUST00022,Priya Agarwal,65,Pune,Current
+CUST00023,Rahul Yadav,43,New Delhi,Savings
+CUST00024,Amit Sharma,36,Chennai,Savings
+CUST00025,Amit Joshi,36,Chennai,Current
+CUST00026,Neha Yadav,35,Bangalore,Savings
+CUST00027,Sneha Yadav,28,Chennai,Savings
+CUST00028,Karan Gupta,60,Chennai,Savings
+CUST00029,Rahul Gupta,41,Pune,Savings
+CUST00030,Pooja Agarwal,49,Pune,Current
+CUST00031,Sneha Mehta,60,Chennai,Savings
+CUST00032,Pooja Yadav,38,Pune,Savings
+CUST00033,Pooja Verma,31,Hyderabad,Savings
+CUST00034,Rahul Singh,57,New Delhi,Current
+CUST00035,Anjali Sharma,29,New Delhi,Savings
+CUST00036,Sneha Verma,57,Chennai,Current
+CUST00037,Rohit Verma,55,Pune,Current
+CUST00038,Amit Yadav,18,Kolkata,Savings
+CUST00039,Rohit Sharma,19,Mumbai,Savings
+CUST00040,Rahul Singh,18,New Delhi,Current
+CUST00041,Amit Gupta,28,New Delhi,Savings
+CUST00042,Rahul Gupta,52,Mumbai,Savings
+CUST00043,Pooja Mehta,28,Hyderabad,Current
+CUST00044,Priya Yadav,37,Hyderabad,Current
+CUST00045,Rahul Yadav,35,Mumbai,Current
+CUST00046,Rohit Verma,52,Chennai,Savings
+CUST00047,Anjali Gupta,54,New Delhi,Savings
+CUST00048,Vikas Yadav,43,Pune,Current
+CUST00049,Anjali Singh,27,Pune,Savings
+CUST00050,Pooja Singh,47,Mumbai,Current
+CUST00051,Priya Agarwal,49,Pune,Current
+CUST00052,Vikas Agarwal,30,Mumbai,Current
+CUST00053,Priya Verma,29,Bangalore,Current
+CUST00054,Priya Verma,47,Kolkata,Current
+CUST00055,Priya Singh,65,Kolkata,Current
+CUST00056,Sneha Singh,37,Mumbai,Savings
+CUST00057,Rahul Agarwal,21,Mumbai,Savings
+CUST00058,Rohit Joshi,18,Pune,Current
+CUST00059,Sneha Verma,51,Pune,Current
+CUST00060,Sneha Verma,35,Bangalore,Current
+CUST00061,Neha Verma,19,Pune,Current
+CUST00062,Rahul Sharma,34,Mumbai,Current
+CUST00063,Rohit Sharma,25,Kolkata,Savings
+CUST00064,Rahul Yadav,24,Chennai,Current
+CUST00065,Amit Joshi,38,Mumbai,Savings
+CUST00066,Neha Sharma,18,Mumbai,Current
+CUST00067,Anjali Verma,36,Bangalore,Savings
+CUST00068,Amit Verma,61,Bangalore,Savings
+CUST00069,Rahul Agarwal,30,Kolkata,Savings
+CUST00070,Rohit Mehta,32,Pune,Savings
+CUST00071,Rahul Singh,62,Bangalore,Current
+CUST00072,Vikas Agarwal,57,Bangalore,Savings
+CUST00073,Rahul Yadav,48,Pune,Savings
+CUST00074,Anjali Gupta,55,Kolkata,Current
+CUST00075,Anjali Mehta,23,Hyderabad,Savings
+CUST00076,Rahul Agarwal,21,Pune,Savings
+CUST00077,Pooja Joshi,54,Hyderabad,Current
+CUST00078,Sneha Agarwal,38,New Delhi,Savings
+CUST00079,Rahul Yadav,32,Mumbai,Savings
+CUST00080,Rahul Verma,62,Chennai,Savings
+CUST00081,Pooja Mehta,40,Hyderabad,Savings
+CUST00082,Sneha Sharma,23,Pune,Current
+CUST00083,Pooja Singh,41,Hyderabad,Savings
+CUST00084,Karan Gupta,25,Bangalore,Current
+CUST00085,Amit Verma,25,Pune,Current
+CUST00086,Rohit Yadav,54,Mumbai,Savings
+CUST00087,Karan Joshi,23,Hyderabad,Current
+CUST00088,Neha Verma,30,Mumbai,Current
+CUST00089,Vikas Yadav,52,Mumbai,Savings
+CUST00090,Pooja Joshi,31,Hyderabad,Savings
+CUST00091,Pooja Yadav,41,Hyderabad,Current
+CUST00092,Rohit Joshi,36,Mumbai,Current
+CUST00093,Anjali Singh,29,Kolkata,Current
+CUST00094,Amit Agarwal,31,Bangalore,Current
+CUST00095,Rahul Mehta,22,Kolkata,Savings
+CUST00096,Pooja Yadav,35,New Delhi,Current
+CUST00097,Neha Singh,25,Pune,Current
+CUST00098,Priya Mehta,50,Hyderabad,Current
+CUST00099,Pooja Gupta,47,New Delhi,Savings
+CUST00100,Priya Singh,25,Mumbai,Current
+CUST00101,Pooja Sharma,25,Bangalore,Savings
+CUST00102,Rahul Joshi,51,Hyderabad,Savings
+CUST00103,Amit Agarwal,56,Bangalore,Savings
+CUST00104,Neha Joshi,40,Hyderabad,Current
+CUST00105,Sneha Verma,30,Mumbai,Savings
+CUST00106,Priya Verma,59,Mumbai,Savings
+CUST00107,Pooja Verma,35,Hyderabad,Savings
+CUST00108,Rahul Yadav,23,Mumbai,Current
+CUST00109,Rohit Mehta,43,Bangalore,Savings
+CUST00110,Rohit Agarwal,20,Pune,Savings
+CUST00111,Anjali Sharma,46,Kolkata,Savings
+CUST00112,Sneha Gupta,28,Kolkata,Savings
+CUST00113,Vikas Sharma,23,Mumbai,Current
+CUST00114,Rahul Singh,57,Mumbai,Savings
+CUST00115,Rohit Agarwal,47,Kolkata,Current
+CUST00116,Vikas Gupta,28,Mumbai,Current
+CUST00117,Rohit Joshi,57,Kolkata,Savings
+CUST00118,Sneha Sharma,35,Bangalore,Current
+CUST00119,Priya Mehta,42,Chennai,Savings
+CUST00120,Priya Mehta,26,Chennai,Savings
+CUST00121,Rahul Gupta,54,Pune,Current
+CUST00122,Rahul Gupta,38,Bangalore,Current
+CUST00123,Amit Yadav,56,Chennai,Savings
+CUST00124,Anjali Sharma,59,New Delhi,Savings
+CUST00125,Rohit Verma,52,Pune,Current
+CUST00126,Sneha Sharma,44,Bangalore,Savings
+CUST00127,Anjali Mehta,43,Hyderabad,Savings
+CUST00128,Rahul Joshi,34,Pune,Current
+CUST00129,Amit Gupta,40,Hyderabad,Current
+CUST00130,Amit Gupta,54,Pune,Current
+CUST00131,Rohit Gupta,21,Bangalore,Current
+CUST00132,Pooja Agarwal,20,Bangalore,Current
+CUST00133,Sneha Agarwal,44,Pune,Savings
+CUST00134,Neha Gupta,46,Mumbai,Savings
+CUST00135,Rahul Gupta,30,Pune,Savings
+CUST00136,Pooja Singh,58,Mumbai,Current
+CUST00137,Neha Agarwal,60,Kolkata,Savings
+CUST00138,Rohit Gupta,38,Bangalore,Current
+CUST00139,Karan Joshi,45,Kolkata,Current
+CUST00140,Vikas Verma,60,Mumbai,Savings
+CUST00141,Rohit Sharma,65,New Delhi,Savings
+CUST00142,Pooja Agarwal,42,Pune,Savings
+CUST00143,Priya Mehta,59,Hyderabad,Savings
+CUST00144,Neha Singh,53,Kolkata,Current
+CUST00145,Anjali Verma,19,New Delhi,Savings
+CUST00146,Rahul Yadav,27,Mumbai,Current
+CUST00147,Anjali Singh,24,Bangalore,Current
+CUST00148,Karan Mehta,29,Bangalore,Savings
+CUST00149,Karan Singh,25,Chennai,Savings
+CUST00150,Karan Sharma,56,Chennai,Savings
+CUST00151,Rohit Agarwal,46,New Delhi,Savings
+CUST00152,Neha Joshi,33,Mumbai,Savings
+CUST00153,Pooja Sharma,64,Chennai,Current
+CUST00154,Karan Agarwal,19,Chennai,Current
+CUST00155,Priya Mehta,39,Kolkata,Current
+CUST00156,Anjali Joshi,30,Chennai,Savings
+CUST00157,Amit Joshi,64,Kolkata,Current
+CUST00158,Karan Sharma,56,Chennai,Savings
+CUST00159,Sneha Verma,39,Hyderabad,Current
+CUST00160,Sneha Sharma,52,Kolkata,Savings
+CUST00161,Priya Verma,25,Kolkata,Savings
+CUST00162,Pooja Sharma,46,New Delhi,Savings
+CUST00163,Neha Joshi,18,Kolkata,Current
+CUST00164,Karan Mehta,34,Pune,Current
+CUST00165,Vikas Singh,24,Hyderabad,Savings
+CUST00166,Sneha Agarwal,65,Bangalore,Savings
+CUST00167,Anjali Sharma,22,Mumbai,Savings
+CUST00168,Pooja Yadav,29,Pune,Current
+CUST00169,Rahul Verma,31,Hyderabad,Savings
+CUST00170,Rahul Yadav,60,Pune,Current
+CUST00171,Karan Verma,57,Kolkata,Savings
+CUST00172,Sneha Mehta,28,Pune,Current
+CUST00173,Neha Agarwal,36,Bangalore,Current
+CUST00174,Rohit Agarwal,19,Bangalore,Current
+CUST00175,Rahul Singh,55,Mumbai,Current
+CUST00176,Rohit Gupta,27,Bangalore,Current
+CUST00177,Pooja Verma,63,New Delhi,Current
+CUST00178,Pooja Verma,46,Hyderabad,Current
+CUST00179,Rahul Singh,51,Hyderabad,Savings
+CUST00180,Karan Verma,24,Bangalore,Current
+CUST00181,Anjali Singh,19,Bangalore,Savings
+CUST00182,Priya Sharma,52,Hyderabad,Savings
+CUST00183,Anjali Sharma,59,Pune,Current
+CUST00184,Karan Yadav,23,Bangalore,Current
+CUST00185,Sneha Gupta,34,Mumbai,Current
+CUST00186,Pooja Singh,54,New Delhi,Current
+CUST00187,Rahul Gupta,19,New Delhi,Savings
+CUST00188,Sneha Verma,60,New Delhi,Current
+CUST00189,Amit Joshi,43,Mumbai,Current
+CUST00190,Sneha Joshi,21,Mumbai,Current
+CUST00191,Amit Yadav,50,New Delhi,Savings
+CUST00192,Rahul Verma,53,Hyderabad,Savings
+CUST00193,Pooja Verma,55,New Delhi,Savings
+CUST00194,Karan Verma,57,Pune,Current
+CUST00195,Pooja Sharma,56,Kolkata,Current
+CUST00196,Pooja Yadav,56,Mumbai,Savings
+CUST00197,Pooja Sharma,25,Pune,Savings
+CUST00198,Karan Yadav,51,Hyderabad,Savings
+CUST00199,Anjali Joshi,21,Mumbai,Savings
+CUST00200,Rahul Yadav,65,Hyderabad,Current
+CUST00201,Karan Sharma,37,New Delhi,Savings
+CUST00202,Karan Verma,57,Pune,Current
+CUST00203,Amit Joshi,31,Chennai,Savings
+CUST00204,Vikas Gupta,37,New Delhi,Current
+CUST00205,Sneha Verma,47,New Delhi,Savings
+CUST00206,Sneha Agarwal,38,Mumbai,Current
+CUST00207,Vikas Singh,44,Kolkata,Savings
+CUST00208,Vikas Gupta,19,New Delhi,Savings
+CUST00209,Rohit Singh,36,Mumbai,Current
+CUST00210,Neha Yadav,52,Mumbai,Savings
+CUST00211,Vikas Verma,24,Mumbai,Savings
+CUST00212,Rahul Agarwal,46,Mumbai,Savings
+CUST00213,Pooja Verma,42,Hyderabad,Savings
+CUST00214,Priya Singh,53,New Delhi,Savings
+CUST00215,Rahul Singh,62,Pune,Savings
+CUST00216,Pooja Gupta,22,New Delhi,Current
+CUST00217,Amit Singh,25,Pune,Savings
+CUST00218,Neha Yadav,62,Pune,Current
+CUST00219,Karan Yadav,48,Hyderabad,Savings
+CUST00220,Priya Singh,23,Bangalore,Savings
+CUST00221,Pooja Singh,36,New Delhi,Savings
+CUST00222,Sneha Agarwal,22,Mumbai,Current
+CUST00223,Rohit Agarwal,49,Bangalore,Savings
+CUST00224,Vikas Joshi,53,New Delhi,Savings
+CUST00225,Sneha Yadav,25,Pune,Current
+CUST00226,Sneha Joshi,50,Hyderabad,Current
+CUST00227,Rohit Joshi,36,Bangalore,Current
+CUST00228,Amit Sharma,34,Kolkata,Current
+CUST00229,Vikas Sharma,44,Hyderabad,Savings
+CUST00230,Amit Mehta,25,Mumbai,Current
+CUST00231,Karan Agarwal,31,Pune,Savings
+CUST00232,Rohit Verma,27,Bangalore,Current
+CUST00233,Karan Sharma,44,Kolkata,Savings
+CUST00234,Neha Mehta,44,Kolkata,Savings
+CUST00235,Anjali Sharma,42,New Delhi,Current
+CUST00236,Vikas Yadav,19,Hyderabad,Savings
+CUST00237,Pooja Joshi,34,Pune,Current
+CUST00238,Vikas Gupta,43,Mumbai,Savings
+CUST00239,Sneha Singh,22,Mumbai,Savings
+CUST00240,Vikas Yadav,53,Pune,Current
+CUST00241,Anjali Yadav,24,New Delhi,Current
+CUST00242,Priya Joshi,35,Kolkata,Savings
+CUST00243,Rahul Mehta,64,Pune,Savings
+CUST00244,Karan Singh,52,Pune,Savings
+CUST00245,Priya Joshi,52,Pune,Current
+CUST00246,Pooja Mehta,45,Bangalore,Savings
+CUST00247,Pooja Verma,60,Hyderabad,Current
+CUST00248,Neha Agarwal,36,Mumbai,Savings
+CUST00249,Rohit Yadav,50,Hyderabad,Savings
+CUST00250,Rohit Gupta,50,Bangalore,Current
+CUST00251,Anjali Sharma,48,Kolkata,Current
+CUST00252,Karan Verma,29,Chennai,Savings
+CUST00253,Amit Mehta,44,Hyderabad,Current
+CUST00254,Rohit Yadav,57,Pune,Current
+CUST00255,Neha Verma,48,Bangalore,Savings
+CUST00256,Neha Sharma,61,Pune,Current
+CUST00257,Rahul Verma,44,Chennai,Savings
+CUST00258,Neha Mehta,25,Bangalore,Current
+CUST00259,Rohit Joshi,32,Mumbai,Current
+CUST00260,Amit Verma,33,Mumbai,Savings
+CUST00261,Neha Joshi,37,Pune,Savings
+CUST00262,Anjali Mehta,32,Mumbai,Current
+CUST00263,Anjali Sharma,33,Bangalore,Savings
+CUST00264,Priya Sharma,64,Kolkata,Current
+CUST00265,Vikas Gupta,52,New Delhi,Current
+CUST00266,Pooja Singh,34,Bangalore,Savings
+CUST00267,Pooja Mehta,65,Hyderabad,Savings
+CUST00268,Rohit Verma,28,Bangalore,Current
+CUST00269,Priya Mehta,57,Hyderabad,Savings
+CUST00270,Anjali Verma,30,Chennai,Current
+CUST00271,Priya Yadav,18,New Delhi,Savings
+CUST00272,Sneha Yadav,43,Mumbai,Savings
+CUST00273,Vikas Singh,49,Chennai,Savings
+CUST00274,Neha Joshi,61,Kolkata,Savings
+CUST00275,Neha Agarwal,31,Mumbai,Savings
+CUST00276,Priya Joshi,53,Bangalore,Savings
+CUST00277,Neha Mehta,21,Chennai,Savings
+CUST00278,Karan Mehta,33,Chennai,Current
+CUST00279,Anjali Mehta,31,Mumbai,Current
+CUST00280,Amit Mehta,62,Pune,Savings
+CUST00281,Karan Mehta,20,New Delhi,Savings
+CUST00282,Anjali Gupta,51,Mumbai,Current
+CUST00283,Neha Joshi,59,Bangalore,Current
+CUST00284,Rahul Sharma,23,Pune,Current
+CUST00285,Sneha Agarwal,63,Hyderabad,Current
+CUST00286,Karan Sharma,25,Hyderabad,Current
+CUST00287,Vikas Singh,63,Bangalore,Savings
+CUST00288,Karan Singh,44,New Delhi,Current
+CUST00289,Vikas Sharma,29,Kolkata,Current
+CUST00290,Vikas Gupta,39,Kolkata,Current
+CUST00291,Neha Mehta,52,Pune,Savings
+CUST00292,Amit Yadav,41,Bangalore,Current
+CUST00293,Rohit Gupta,22,Mumbai,Savings
+CUST00294,Sneha Gupta,46,Pune,Current
+CUST00295,Neha Sharma,27,Bangalore,Current
+CUST00296,Amit Gupta,24,Kolkata,Savings
+CUST00297,Vikas Gupta,58,Hyderabad,Current
+CUST00298,Vikas Verma,60,Hyderabad,Current
+CUST00299,Rohit Mehta,27,Bangalore,Savings
+CUST00300,Priya Sharma,19,New Delhi,Current
+CUST00301,Rohit Joshi,60,Hyderabad,Savings
+CUST00302,Rohit Yadav,41,New Delhi,Current
+CUST00303,Vikas Verma,36,Chennai,Current
+CUST00304,Amit Sharma,63,New Delhi,Savings
+CUST00305,Rohit Agarwal,27,Hyderabad,Savings
+CUST00306,Anjali Verma,33,New Delhi,Current
+CUST00307,Anjali Agarwal,41,New Delhi,Savings
+CUST00308,Pooja Sharma,56,Hyderabad,Current
+CUST00309,Vikas Agarwal,25,Hyderabad,Savings
+CUST00310,Karan Sharma,60,Pune,Current
+CUST00311,Priya Gupta,41,Kolkata,Current
+CUST00312,Sneha Joshi,44,Hyderabad,Savings
+CUST00313,Karan Singh,62,Chennai,Savings
+CUST00314,Neha Mehta,37,Chennai,Savings
+CUST00315,Karan Yadav,65,New Delhi,Savings
+CUST00316,Vikas Gupta,36,Chennai,Savings
+CUST00317,Priya Singh,63,Hyderabad,Current
+CUST00318,Neha Joshi,27,Kolkata,Savings
+CUST00319,Sneha Mehta,61,Pune,Current
+CUST00320,Rahul Singh,50,Mumbai,Current
+CUST00321,Pooja Sharma,49,Pune,Current
+CUST00322,Vikas Yadav,27,New Delhi,Savings
+CUST00323,Amit Joshi,53,New Delhi,Current
+CUST00324,Rahul Mehta,46,Chennai,Current
+CUST00325,Vikas Verma,45,Kolkata,Savings
+CUST00326,Pooja Singh,36,Mumbai,Savings
+CUST00327,Sneha Yadav,32,Mumbai,Current
+CUST00328,Karan Agarwal,61,Hyderabad,Current
+CUST00329,Pooja Sharma,44,Kolkata,Savings
+CUST00330,Priya Yadav,62,New Delhi,Current
+CUST00331,Karan Joshi,64,Hyderabad,Savings
+CUST00332,Amit Verma,34,Kolkata,Savings
+CUST00333,Rohit Mehta,53,Chennai,Current
+CUST00334,Pooja Joshi,48,Bangalore,Current
+CUST00335,Pooja Singh,54,Mumbai,Savings
+CUST00336,Pooja Gupta,56,Kolkata,Savings
+CUST00337,Rohit Verma,40,Pune,Savings
+CUST00338,Priya Singh,45,Kolkata,Savings
+CUST00339,Anjali Mehta,25,Pune,Current
+CUST00340,Vikas Yadav,60,Chennai,Savings
+CUST00341,Rohit Yadav,54,Hyderabad,Current
+CUST00342,Karan Mehta,30,New Delhi,Savings
+CUST00343,Neha Verma,46,Chennai,Savings
+CUST00344,Anjali Yadav,42,Bangalore,Savings
+CUST00345,Rohit Sharma,47,Pune,Savings
+CUST00346,Vikas Gupta,58,Pune,Savings
+CUST00347,Pooja Joshi,54,Chennai,Current
+CUST00348,Neha Verma,27,Kolkata,Current
+CUST00349,Rahul Singh,32,Mumbai,Savings
+CUST00350,Rohit Joshi,38,Pune,Current
+CUST00351,Karan Joshi,33,Mumbai,Current
+CUST00352,Sneha Sharma,34,Kolkata,Current
+CUST00353,Anjali Sharma,32,Bangalore,Savings
+CUST00354,Vikas Agarwal,22,Mumbai,Savings
+CUST00355,Karan Sharma,22,Chennai,Current
+CUST00356,Priya Singh,61,Pune,Current
+CUST00357,Pooja Agarwal,23,Mumbai,Savings
+CUST00358,Karan Joshi,37,New Delhi,Current
+CUST00359,Rahul Singh,50,New Delhi,Current
+CUST00360,Sneha Gupta,65,Kolkata,Savings
+CUST00361,Karan Singh,20,Bangalore,Current
+CUST00362,Neha Gupta,34,Bangalore,Savings
+CUST00363,Rohit Yadav,22,New Delhi,Savings
+CUST00364,Rahul Gupta,21,New Delhi,Savings
+CUST00365,Rahul Gupta,18,Mumbai,Current
+CUST00366,Priya Joshi,50,Mumbai,Savings
+CUST00367,Rahul Mehta,34,Hyderabad,Current
+CUST00368,Anjali Joshi,57,Pune,Current
+CUST00369,Amit Verma,55,Mumbai,Savings
+CUST00370,Rohit Joshi,22,Chennai,Savings
+CUST00371,Rohit Singh,62,Hyderabad,Current
+CUST00372,Pooja Gupta,36,Kolkata,Current
+CUST00373,Amit Sharma,20,Pune,Current
+CUST00374,Sneha Singh,65,New Delhi,Savings
+CUST00375,Neha Verma,37,Pune,Current
+CUST00376,Neha Yadav,28,Hyderabad,Current
+CUST00377,Sneha Yadav,46,Chennai,Current
+CUST00378,Anjali Agarwal,34,Mumbai,Current
+CUST00379,Vikas Gupta,37,Kolkata,Current
+CUST00380,Priya Sharma,20,Chennai,Current
+CUST00381,Vikas Gupta,21,Pune,Savings
+CUST00382,Rahul Singh,65,Pune,Savings
+CUST00383,Rahul Singh,54,Chennai,Savings
+CUST00384,Rahul Singh,59,Chennai,Savings
+CUST00385,Rohit Agarwal,61,Chennai,Current
+CUST00386,Neha Gupta,27,Mumbai,Savings
+CUST00387,Priya Sharma,60,Mumbai,Current
+CUST00388,Sneha Joshi,63,Bangalore,Current
+CUST00389,Karan Yadav,32,New Delhi,Current
+CUST00390,Amit Agarwal,48,Kolkata,Savings
+CUST00391,Rahul Yadav,18,Bangalore,Current
+CUST00392,Anjali Sharma,45,Bangalore,Current
+CUST00393,Amit Agarwal,47,Pune,Current
+CUST00394,Neha Mehta,36,Chennai,Savings
+CUST00395,Rahul Singh,35,Kolkata,Current
+CUST00396,Rohit Mehta,29,Mumbai,Current
+CUST00397,Rahul Mehta,62,Pune,Current
+CUST00398,Pooja Singh,51,Bangalore,Current
+CUST00399,Priya Verma,23,New Delhi,Current
+CUST00400,Rahul Yadav,60,Pune,Current
+CUST00401,Sneha Singh,44,Bangalore,Current
+CUST00402,Sneha Joshi,29,Bangalore,Savings
+CUST00403,Rahul Yadav,58,New Delhi,Savings
+CUST00404,Vikas Yadav,64,Bangalore,Savings
+CUST00405,Anjali Joshi,37,Bangalore,Savings
+CUST00406,Rahul Joshi,54,Bangalore,Savings
+CUST00407,Neha Agarwal,22,Pune,Savings
+CUST00408,Rohit Gupta,31,Pune,Current
+CUST00409,Neha Singh,21,Hyderabad,Savings
+CUST00410,Anjali Joshi,50,Chennai,Savings
+CUST00411,Rahul Mehta,44,Hyderabad,Savings
+CUST00412,Sneha Joshi,34,Bangalore,Current
+CUST00413,Rohit Joshi,41,Kolkata,Current
+CUST00414,Rohit Verma,56,Bangalore,Current
+CUST00415,Anjali Yadav,40,Pune,Savings
+CUST00416,Vikas Yadav,26,Mumbai,Savings
+CUST00417,Rahul Gupta,51,Mumbai,Savings
+CUST00418,Amit Yadav,40,Chennai,Current
+CUST00419,Rohit Mehta,28,Kolkata,Current
+CUST00420,Amit Gupta,56,Mumbai,Savings
+CUST00421,Vikas Yadav,43,Bangalore,Current
+CUST00422,Vikas Agarwal,64,New Delhi,Current
+CUST00423,Sneha Singh,18,Mumbai,Savings
+CUST00424,Priya Joshi,34,Hyderabad,Current
+CUST00425,Sneha Yadav,52,Hyderabad,Current
+CUST00426,Pooja Gupta,51,Kolkata,Current
+CUST00427,Karan Singh,30,Pune,Savings
+CUST00428,Neha Joshi,54,New Delhi,Current
+CUST00429,Neha Verma,63,Pune,Savings
+CUST00430,Anjali Verma,24,Kolkata,Savings
+CUST00431,Amit Gupta,23,Hyderabad,Current
+CUST00432,Sneha Yadav,42,Bangalore,Savings
+CUST00433,Rahul Yadav,43,Bangalore,Current
+CUST00434,Rahul Mehta,57,Chennai,Current
+CUST00435,Neha Yadav,61,Kolkata,Current
+CUST00436,Vikas Mehta,63,Chennai,Current
+CUST00437,Pooja Joshi,51,Bangalore,Current
+CUST00438,Rohit Mehta,41,Mumbai,Current
+CUST00439,Sneha Sharma,65,New Delhi,Savings
+CUST00440,Amit Sharma,54,Bangalore,Savings
+CUST00441,Anjali Yadav,55,Kolkata,Current
+CUST00442,Rahul Agarwal,31,New Delhi,Savings
+CUST00443,Neha Agarwal,44,Pune,Current
+CUST00444,Amit Verma,18,New Delhi,Savings
+CUST00445,Priya Agarwal,42,Hyderabad,Savings
+CUST00446,Neha Yadav,58,Bangalore,Current
+CUST00447,Karan Gupta,23,New Delhi,Current
+CUST00448,Amit Verma,52,Bangalore,Current
+CUST00449,Pooja Mehta,44,Bangalore,Savings
+CUST00450,Neha Joshi,40,Bangalore,Savings
+CUST00451,Rahul Verma,46,Kolkata,Savings
+CUST00452,Vikas Verma,26,Kolkata,Current
+CUST00453,Vikas Singh,33,Bangalore,Savings
+CUST00454,Pooja Joshi,37,Mumbai,Current
+CUST00455,Pooja Sharma,50,New Delhi,Current
+CUST00456,Vikas Agarwal,51,Bangalore,Savings
+CUST00457,Anjali Gupta,34,Kolkata,Savings
+CUST00458,Karan Agarwal,63,Kolkata,Current
+CUST00459,Pooja Singh,49,New Delhi,Current
+CUST00460,Priya Yadav,38,Chennai,Savings
+CUST00461,Neha Agarwal,51,New Delhi,Savings
+CUST00462,Neha Sharma,51,Mumbai,Current
+CUST00463,Pooja Agarwal,20,Kolkata,Current
+CUST00464,Rohit Agarwal,41,Mumbai,Current
+CUST00465,Priya Agarwal,28,Bangalore,Savings
+CUST00466,Vikas Joshi,50,New Delhi,Savings
+CUST00467,Pooja Sharma,37,Hyderabad,Current
+CUST00468,Karan Verma,47,Kolkata,Savings
+CUST00469,Amit Joshi,33,Kolkata,Current
+CUST00470,Vikas Singh,41,Kolkata,Current
+CUST00471,Pooja Sharma,32,Kolkata,Savings
+CUST00472,Anjali Joshi,57,Hyderabad,Current
+CUST00473,Pooja Verma,25,Bangalore,Savings
+CUST00474,Rohit Yadav,36,Mumbai,Current
+CUST00475,Karan Singh,27,Kolkata,Savings
+CUST00476,Anjali Singh,27,Pune,Current
+CUST00477,Neha Mehta,35,New Delhi,Current
+CUST00478,Sneha Sharma,51,New Delhi,Current
+CUST00479,Vikas Gupta,30,Kolkata,Current
+CUST00480,Amit Verma,29,Chennai,Current
+CUST00481,Karan Verma,46,New Delhi,Savings
+CUST00482,Anjali Yadav,28,Kolkata,Current
+CUST00483,Rahul Joshi,61,New Delhi,Current
+CUST00484,Amit Agarwal,38,Hyderabad,Savings
+CUST00485,Karan Gupta,48,Pune,Savings
+CUST00486,Rahul Agarwal,60,Mumbai,Savings
+CUST00487,Anjali Joshi,36,New Delhi,Savings
+CUST00488,Vikas Mehta,59,Pune,Savings
+CUST00489,Sneha Mehta,22,Kolkata,Savings
+CUST00490,Rohit Gupta,34,New Delhi,Savings
+CUST00491,Amit Mehta,59,Chennai,Current
+CUST00492,Karan Singh,59,Mumbai,Savings
+CUST00493,Amit Gupta,40,New Delhi,Current
+CUST00494,Pooja Sharma,37,Hyderabad,Savings
+CUST00495,Priya Mehta,65,Kolkata,Savings
+CUST00496,Sneha Singh,22,New Delhi,Savings
+CUST00497,Vikas Joshi,64,Chennai,Savings
+CUST00498,Sneha Agarwal,64,New Delhi,Current
+CUST00499,Rohit Agarwal,33,Kolkata,Savings
+CUST00500,Pooja Verma,51,Kolkata,Savings
+CUST00501,Rahul Agarwal,28,Kolkata,Current
+CUST00502,Rahul Mehta,52,Hyderabad,Current
+CUST00503,Pooja Singh,64,Hyderabad,Savings
+CUST00504,Rahul Yadav,52,New Delhi,Savings
+CUST00505,Priya Yadav,44,New Delhi,Savings
+CUST00506,Neha Sharma,49,New Delhi,Savings
+CUST00507,Rohit Yadav,35,Hyderabad,Current
+CUST00508,Priya Joshi,60,Kolkata,Current
+CUST00509,Pooja Agarwal,35,Mumbai,Savings
+CUST00510,Vikas Agarwal,64,New Delhi,Savings
+CUST00511,Neha Gupta,21,Chennai,Savings
+CUST00512,Neha Yadav,26,Mumbai,Savings
+CUST00513,Neha Gupta,33,Bangalore,Savings
+CUST00514,Vikas Yadav,34,Kolkata,Current
+CUST00515,Rahul Gupta,62,Bangalore,Current
+CUST00516,Pooja Gupta,64,Hyderabad,Savings
+CUST00517,Vikas Mehta,18,Pune,Savings
+CUST00518,Pooja Agarwal,58,Hyderabad,Current
+CUST00519,Rohit Singh,43,Chennai,Current
+CUST00520,Sneha Singh,18,Kolkata,Savings
+CUST00521,Rohit Joshi,60,Kolkata,Current
+CUST00522,Amit Yadav,41,Chennai,Current
+CUST00523,Amit Gupta,42,New Delhi,Current
+CUST00524,Neha Mehta,52,Mumbai,Savings
+CUST00525,Rohit Agarwal,25,Chennai,Current
+CUST00526,Karan Yadav,53,Bangalore,Current
+CUST00527,Rahul Yadav,57,Hyderabad,Current
+CUST00528,Vikas Mehta,33,Bangalore,Savings
+CUST00529,Sneha Joshi,65,Kolkata,Current
+CUST00530,Neha Gupta,22,Kolkata,Savings
+CUST00531,Rohit Agarwal,24,Kolkata,Savings
+CUST00532,Sneha Agarwal,36,Kolkata,Savings
+CUST00533,Pooja Singh,40,New Delhi,Current
+CUST00534,Vikas Gupta,30,Chennai,Savings
+CUST00535,Neha Gupta,44,Kolkata,Current
+CUST00536,Amit Gupta,38,Mumbai,Savings
+CUST00537,Priya Sharma,45,Mumbai,Savings
+CUST00538,Priya Gupta,27,New Delhi,Savings
+CUST00539,Pooja Verma,44,Chennai,Savings
+CUST00540,Rahul Joshi,52,Bangalore,Savings
+CUST00541,Sneha Sharma,35,Hyderabad,Current
+CUST00542,Karan Yadav,42,Hyderabad,Current
+CUST00543,Priya Yadav,22,Hyderabad,Savings
+CUST00544,Karan Mehta,23,Hyderabad,Savings
+CUST00545,Priya Verma,31,Bangalore,Current
+CUST00546,Karan Gupta,35,Pune,Current
+CUST00547,Priya Sharma,62,New Delhi,Current
+CUST00548,Priya Gupta,20,New Delhi,Current
+CUST00549,Karan Agarwal,21,Pune,Current
+CUST00550,Vikas Yadav,52,Kolkata,Savings
+CUST00551,Amit Singh,46,Hyderabad,Current
+CUST00552,Priya Mehta,52,Bangalore,Savings
+CUST00553,Karan Gupta,32,New Delhi,Current
+CUST00554,Rahul Gupta,29,Mumbai,Current
+CUST00555,Pooja Agarwal,29,Pune,Savings
+CUST00556,Vikas Joshi,44,Pune,Savings
+CUST00557,Anjali Agarwal,27,Chennai,Current
+CUST00558,Priya Agarwal,29,Bangalore,Savings
+CUST00559,Sneha Sharma,33,Bangalore,Savings
+CUST00560,Karan Sharma,45,Mumbai,Current
+CUST00561,Amit Gupta,38,Chennai,Savings
+CUST00562,Rohit Gupta,46,Kolkata,Savings
+CUST00563,Pooja Agarwal,40,Chennai,Savings
+CUST00564,Neha Joshi,49,Mumbai,Savings
+CUST00565,Vikas Sharma,20,New Delhi,Savings
+CUST00566,Amit Mehta,42,Pune,Current
+CUST00567,Priya Mehta,44,New Delhi,Savings
+CUST00568,Priya Yadav,56,Kolkata,Savings
+CUST00569,Rahul Mehta,49,New Delhi,Current
+CUST00570,Rohit Gupta,53,Bangalore,Savings
+CUST00571,Rahul Mehta,25,Bangalore,Current
+CUST00572,Vikas Yadav,58,Kolkata,Current
+CUST00573,Rohit Singh,35,Bangalore,Current
+CUST00574,Vikas Gupta,31,Chennai,Current
+CUST00575,Neha Sharma,33,Mumbai,Current
+CUST00576,Rahul Yadav,24,Bangalore,Savings
+CUST00577,Rahul Singh,46,Hyderabad,Current
+CUST00578,Neha Verma,63,Bangalore,Savings
+CUST00579,Rahul Singh,33,Bangalore,Current
+CUST00580,Amit Gupta,49,New Delhi,Current
+CUST00581,Rahul Yadav,57,Hyderabad,Savings
+CUST00582,Sneha Verma,65,Bangalore,Current
+CUST00583,Vikas Joshi,45,New Delhi,Savings
+CUST00584,Amit Verma,18,Kolkata,Savings
+CUST00585,Sneha Agarwal,47,Mumbai,Savings
+CUST00586,Vikas Verma,37,Pune,Current
+CUST00587,Sneha Singh,60,Pune,Savings
+CUST00588,Vikas Gupta,28,New Delhi,Current
+CUST00589,Amit Yadav,31,Mumbai,Current
+CUST00590,Anjali Agarwal,48,Hyderabad,Current
+CUST00591,Pooja Yadav,54,Pune,Savings
+CUST00592,Rahul Agarwal,57,Kolkata,Savings
+CUST00593,Vikas Verma,23,New Delhi,Savings
+CUST00594,Sneha Joshi,56,Chennai,Savings
+CUST00595,Rohit Sharma,30,Bangalore,Current
+CUST00596,Sneha Joshi,61,Mumbai,Savings
+CUST00597,Sneha Verma,44,New Delhi,Savings
+CUST00598,Amit Agarwal,61,Chennai,Savings
+CUST00599,Priya Agarwal,38,Chennai,Current
+CUST00600,Vikas Singh,37,Pune,Current
+CUST00601,Pooja Singh,31,Pune,Current
+CUST00602,Sneha Yadav,63,Mumbai,Savings
+CUST00603,Amit Joshi,34,Mumbai,Current
+CUST00604,Neha Yadav,25,Hyderabad,Savings
+CUST00605,Amit Mehta,61,Chennai,Savings
+CUST00606,Neha Agarwal,39,Bangalore,Current
+CUST00607,Vikas Verma,26,New Delhi,Savings
+CUST00608,Rahul Joshi,40,Hyderabad,Current
+CUST00609,Pooja Gupta,32,Pune,Savings
+CUST00610,Rahul Verma,54,Kolkata,Current
+CUST00611,Amit Sharma,64,Hyderabad,Savings
+CUST00612,Anjali Verma,38,Bangalore,Savings
+CUST00613,Amit Agarwal,29,Pune,Savings
+CUST00614,Anjali Joshi,34,Hyderabad,Savings
+CUST00615,Neha Sharma,36,Bangalore,Current
+CUST00616,Pooja Gupta,61,New Delhi,Savings
+CUST00617,Neha Agarwal,30,Hyderabad,Current
+CUST00618,Karan Verma,48,New Delhi,Current
+CUST00619,Pooja Verma,43,Kolkata,Current
+CUST00620,Karan Verma,61,New Delhi,Current
+CUST00621,Karan Mehta,37,Bangalore,Savings
+CUST00622,Rohit Agarwal,64,New Delhi,Current
+CUST00623,Rahul Verma,22,New Delhi,Current
+CUST00624,Neha Sharma,65,Kolkata,Current
+CUST00625,Neha Gupta,50,Kolkata,Savings
+CUST00626,Neha Agarwal,25,Chennai,Current
+CUST00627,Pooja Mehta,25,Bangalore,Current
+CUST00628,Vikas Singh,26,Pune,Current
+CUST00629,Amit Gupta,24,Kolkata,Current
+CUST00630,Neha Gupta,39,Hyderabad,Savings
+CUST00631,Amit Mehta,33,Mumbai,Savings
+CUST00632,Rahul Mehta,55,Hyderabad,Savings
+CUST00633,Priya Gupta,41,Mumbai,Current
+CUST00634,Pooja Sharma,21,Chennai,Savings
+CUST00635,Rohit Verma,22,Kolkata,Current
+CUST00636,Pooja Joshi,43,Pune,Savings
+CUST00637,Priya Verma,18,New Delhi,Savings
+CUST00638,Sneha Gupta,55,Bangalore,Savings
+CUST00639,Neha Verma,62,Pune,Savings
+CUST00640,Karan Mehta,60,New Delhi,Savings
+CUST00641,Rohit Yadav,58,Kolkata,Savings
+CUST00642,Karan Verma,60,Mumbai,Current
+CUST00643,Karan Agarwal,42,Hyderabad,Savings
+CUST00644,Rohit Sharma,42,Mumbai,Savings
+CUST00645,Rahul Agarwal,51,Pune,Current
+CUST00646,Amit Yadav,52,New Delhi,Current
+CUST00647,Karan Sharma,29,Kolkata,Savings
+CUST00648,Priya Verma,58,New Delhi,Current
+CUST00649,Karan Agarwal,54,Mumbai,Savings
+CUST00650,Amit Gupta,19,Mumbai,Current
+CUST00651,Karan Sharma,33,Kolkata,Savings
+CUST00652,Priya Verma,27,Pune,Current
+CUST00653,Amit Joshi,52,New Delhi,Current
+CUST00654,Anjali Singh,38,Pune,Savings
+CUST00655,Pooja Sharma,39,Chennai,Current
+CUST00656,Pooja Joshi,31,Chennai,Savings
+CUST00657,Amit Yadav,35,Chennai,Savings
+CUST00658,Pooja Agarwal,30,Kolkata,Current
+CUST00659,Priya Singh,48,Chennai,Current
+CUST00660,Karan Verma,51,Mumbai,Savings
+CUST00661,Rohit Yadav,24,Bangalore,Current
+CUST00662,Priya Verma,42,Bangalore,Savings
+CUST00663,Priya Gupta,24,Mumbai,Current
+CUST00664,Rahul Mehta,65,Chennai,Savings
+CUST00665,Anjali Mehta,45,Chennai,Savings
+CUST00666,Sneha Singh,30,Chennai,Current
+CUST00667,Neha Gupta,54,New Delhi,Current
+CUST00668,Vikas Joshi,19,Hyderabad,Current
+CUST00669,Vikas Joshi,23,Mumbai,Savings
+CUST00670,Priya Singh,22,Hyderabad,Savings
+CUST00671,Sneha Verma,65,Kolkata,Savings
+CUST00672,Rahul Joshi,40,Bangalore,Current
+CUST00673,Rahul Mehta,27,Bangalore,Current
+CUST00674,Priya Mehta,60,Bangalore,Current
+CUST00675,Amit Mehta,34,Bangalore,Current
+CUST00676,Rahul Yadav,35,Chennai,Savings
+CUST00677,Rahul Sharma,21,Hyderabad,Current
+CUST00678,Anjali Mehta,59,New Delhi,Current
+CUST00679,Anjali Gupta,38,Chennai,Savings
+CUST00680,Pooja Joshi,58,Pune,Savings
+CUST00681,Amit Agarwal,43,Hyderabad,Savings
+CUST00682,Karan Gupta,44,Kolkata,Current
+CUST00683,Rohit Yadav,44,Pune,Current
+CUST00684,Neha Mehta,48,Mumbai,Current
+CUST00685,Neha Yadav,42,Pune,Current
+CUST00686,Pooja Agarwal,37,Mumbai,Current
+CUST00687,Vikas Verma,63,New Delhi,Savings
+CUST00688,Sneha Gupta,29,Mumbai,Current
+CUST00689,Karan Gupta,39,New Delhi,Savings
+CUST00690,Karan Joshi,40,Bangalore,Current
+CUST00691,Rahul Yadav,62,Mumbai,Current
+CUST00692,Anjali Yadav,27,Chennai,Savings
+CUST00693,Rohit Mehta,65,Chennai,Current
+CUST00694,Vikas Sharma,38,Pune,Current
+CUST00695,Sneha Yadav,34,Kolkata,Savings
+CUST00696,Rohit Agarwal,62,Pune,Current
+CUST00697,Amit Yadav,36,Pune,Savings
+CUST00698,Rahul Joshi,28,Bangalore,Current
+CUST00699,Rahul Yadav,30,Chennai,Current
+CUST00700,Anjali Joshi,53,Pune,Current
+CUST00701,Sneha Yadav,44,Mumbai,Current
+CUST00702,Rahul Yadav,47,Kolkata,Savings
+CUST00703,Sneha Yadav,37,Kolkata,Savings
+CUST00704,Sneha Sharma,59,New Delhi,Savings
+CUST00705,Pooja Verma,43,New Delhi,Savings
+CUST00706,Anjali Yadav,62,New Delhi,Current
+CUST00707,Anjali Sharma,40,Hyderabad,Current
+CUST00708,Amit Yadav,18,Hyderabad,Current
+CUST00709,Sneha Singh,31,New Delhi,Current
+CUST00710,Karan Singh,28,Bangalore,Current
+CUST00711,Rahul Verma,52,Bangalore,Current
+CUST00712,Rahul Singh,31,New Delhi,Savings
+CUST00713,Sneha Joshi,51,Pune,Current
+CUST00714,Rahul Singh,19,Bangalore,Current
+CUST00715,Rohit Joshi,32,Chennai,Savings
+CUST00716,Rahul Mehta,37,Pune,Savings
+CUST00717,Sneha Mehta,55,Hyderabad,Current
+CUST00718,Amit Agarwal,22,Chennai,Current
+CUST00719,Karan Verma,65,Hyderabad,Savings
+CUST00720,Sneha Mehta,21,Kolkata,Current
+CUST00721,Priya Singh,53,Bangalore,Current
+CUST00722,Vikas Joshi,39,New Delhi,Current
+CUST00723,Rohit Verma,38,Kolkata,Current
+CUST00724,Sneha Sharma,57,Chennai,Savings
+CUST00725,Rahul Verma,62,Pune,Savings
+CUST00726,Vikas Sharma,38,Hyderabad,Savings
+CUST00727,Karan Yadav,60,Mumbai,Savings
+CUST00728,Pooja Verma,37,Kolkata,Savings
+CUST00729,Vikas Mehta,64,Kolkata,Savings
+CUST00730,Karan Yadav,19,New Delhi,Current
+CUST00731,Neha Agarwal,25,Mumbai,Current
+CUST00732,Karan Gupta,35,Pune,Current
+CUST00733,Pooja Agarwal,44,Chennai,Savings
+CUST00734,Anjali Yadav,39,Bangalore,Savings
+CUST00735,Neha Verma,51,Mumbai,Savings
+CUST00736,Sneha Yadav,40,Pune,Savings
+CUST00737,Rahul Yadav,35,Pune,Savings
+CUST00738,Rahul Yadav,26,Pune,Savings
+CUST00739,Pooja Yadav,48,Pune,Savings
+CUST00740,Neha Agarwal,58,Pune,Savings
+CUST00741,Priya Singh,40,Mumbai,Savings
+CUST00742,Pooja Singh,24,New Delhi,Savings
+CUST00743,Neha Yadav,41,Hyderabad,Savings
+CUST00744,Sneha Gupta,61,Chennai,Savings
+CUST00745,Sneha Joshi,20,Hyderabad,Current
+CUST00746,Rahul Verma,59,Bangalore,Savings
+CUST00747,Neha Joshi,33,Kolkata,Current
+CUST00748,Rahul Singh,19,New Delhi,Savings
+CUST00749,Pooja Sharma,24,Kolkata,Current
+CUST00750,Rahul Gupta,46,Mumbai,Current
+CUST00751,Priya Singh,43,Kolkata,Savings
+CUST00752,Rahul Sharma,25,New Delhi,Savings
+CUST00753,Amit Singh,20,Mumbai,Savings
+CUST00754,Amit Sharma,64,New Delhi,Savings
+CUST00755,Karan Mehta,18,Mumbai,Savings
+CUST00756,Rohit Gupta,37,Mumbai,Savings
+CUST00757,Rahul Verma,55,Chennai,Savings
+CUST00758,Rohit Verma,64,Bangalore,Current
+CUST00759,Rohit Yadav,34,New Delhi,Savings
+CUST00760,Rahul Sharma,54,Hyderabad,Savings
+CUST00761,Rahul Sharma,57,Mumbai,Savings
+CUST00762,Rohit Gupta,63,Mumbai,Current
+CUST00763,Vikas Verma,27,Hyderabad,Current
+CUST00764,Pooja Singh,32,New Delhi,Savings
+CUST00765,Amit Singh,23,Bangalore,Savings
+CUST00766,Amit Joshi,29,Mumbai,Savings
+CUST00767,Anjali Sharma,56,Kolkata,Current
+CUST00768,Neha Mehta,25,Chennai,Current
+CUST00769,Rohit Yadav,27,Pune,Savings
+CUST00770,Sneha Singh,32,Mumbai,Savings
+CUST00771,Amit Mehta,35,Pune,Savings
+CUST00772,Amit Verma,61,Pune,Current
+CUST00773,Karan Verma,28,Hyderabad,Savings
+CUST00774,Priya Singh,49,Bangalore,Savings
+CUST00775,Pooja Verma,56,New Delhi,Current
+CUST00776,Karan Mehta,33,Chennai,Savings
+CUST00777,Pooja Yadav,53,Mumbai,Current
+CUST00778,Neha Verma,53,New Delhi,Savings
+CUST00779,Anjali Gupta,58,Kolkata,Current
+CUST00780,Vikas Sharma,29,Mumbai,Current
+CUST00781,Vikas Agarwal,58,Kolkata,Current
+CUST00782,Karan Mehta,49,New Delhi,Current
+CUST00783,Amit Yadav,23,Pune,Current
+CUST00784,Pooja Verma,37,Bangalore,Savings
+CUST00785,Karan Verma,26,Bangalore,Savings
+CUST00786,Karan Gupta,32,Kolkata,Current
+CUST00787,Priya Yadav,50,Mumbai,Savings
+CUST00788,Amit Agarwal,29,Mumbai,Current
+CUST00789,Rahul Mehta,31,New Delhi,Current
+CUST00790,Pooja Mehta,47,Hyderabad,Current
+CUST00791,Rohit Yadav,28,Hyderabad,Current
+CUST00792,Anjali Mehta,55,Kolkata,Savings
+CUST00793,Sneha Joshi,40,Pune,Savings
+CUST00794,Priya Yadav,37,New Delhi,Savings
+CUST00795,Rohit Sharma,37,Chennai,Savings
+CUST00796,Priya Joshi,34,Chennai,Savings
+CUST00797,Karan Singh,32,Hyderabad,Savings
+CUST00798,Priya Yadav,45,Bangalore,Current
+CUST00799,Priya Singh,63,Chennai,Current
+CUST00800,Pooja Verma,37,Mumbai,Current
+CUST00801,Amit Singh,29,Hyderabad,Current
+CUST00802,Priya Sharma,34,Bangalore,Savings
+CUST00803,Anjali Singh,35,Mumbai,Savings
+CUST00804,Karan Joshi,25,Pune,Current
+CUST00805,Rahul Agarwal,19,Kolkata,Current
+CUST00806,Anjali Agarwal,49,Hyderabad,Savings
+CUST00807,Priya Sharma,45,New Delhi,Current
+CUST00808,Amit Verma,65,Mumbai,Current
+CUST00809,Anjali Verma,18,Chennai,Current
+CUST00810,Neha Singh,65,Pune,Current
+CUST00811,Sneha Verma,42,New Delhi,Current
+CUST00812,Priya Sharma,48,New Delhi,Savings
+CUST00813,Priya Agarwal,54,Kolkata,Savings
+CUST00814,Vikas Yadav,31,Mumbai,Current
+CUST00815,Priya Agarwal,47,Chennai,Current
+CUST00816,Rahul Singh,30,Mumbai,Current
+CUST00817,Pooja Yadav,49,Hyderabad,Savings
+CUST00818,Pooja Mehta,19,Mumbai,Current
+CUST00819,Sneha Verma,20,Pune,Current
+CUST00820,Rahul Singh,61,New Delhi,Savings
+CUST00821,Pooja Joshi,35,Mumbai,Savings
+CUST00822,Vikas Singh,25,Bangalore,Current
+CUST00823,Vikas Sharma,18,Pune,Current
+CUST00824,Priya Gupta,49,New Delhi,Savings
+CUST00825,Rahul Singh,20,Mumbai,Savings
+CUST00826,Karan Yadav,62,New Delhi,Current
+CUST00827,Amit Agarwal,58,Mumbai,Savings
+CUST00828,Karan Joshi,43,Pune,Savings
+CUST00829,Anjali Verma,58,Kolkata,Savings
+CUST00830,Vikas Sharma,56,Mumbai,Current
+CUST00831,Vikas Gupta,23,New Delhi,Current
+CUST00832,Priya Sharma,36,Hyderabad,Current
+CUST00833,Amit Singh,36,New Delhi,Current
+CUST00834,Rohit Agarwal,55,Bangalore,Savings
+CUST00835,Neha Joshi,18,Pune,Current
+CUST00836,Anjali Agarwal,33,Chennai,Current
+CUST00837,Karan Sharma,29,Pune,Current
+CUST00838,Anjali Sharma,34,Kolkata,Current
+CUST00839,Sneha Verma,37,Kolkata,Current
+CUST00840,Amit Joshi,60,New Delhi,Savings
+CUST00841,Priya Mehta,58,Chennai,Current
+CUST00842,Sneha Verma,47,Bangalore,Savings
+CUST00843,Sneha Gupta,60,New Delhi,Savings
+CUST00844,Karan Sharma,54,Kolkata,Current
+CUST00845,Karan Verma,38,New Delhi,Current
+CUST00846,Rohit Yadav,21,Chennai,Savings
+CUST00847,Vikas Sharma,46,Hyderabad,Savings
+CUST00848,Priya Agarwal,43,Chennai,Current
+CUST00849,Pooja Sharma,36,Mumbai,Current
+CUST00850,Anjali Singh,52,Mumbai,Current
+CUST00851,Vikas Verma,32,Hyderabad,Current
+CUST00852,Karan Gupta,64,Bangalore,Current
+CUST00853,Amit Yadav,43,Hyderabad,Savings
+CUST00854,Priya Joshi,22,Mumbai,Current
+CUST00855,Priya Mehta,60,Bangalore,Current
+CUST00856,Priya Sharma,25,Kolkata,Current
+CUST00857,Pooja Singh,50,Mumbai,Savings
+CUST00858,Rahul Yadav,23,Bangalore,Savings
+CUST00859,Vikas Yadav,24,Pune,Current
+CUST00860,Rahul Mehta,58,Bangalore,Current
+CUST00861,Amit Sharma,35,Pune,Savings
+CUST00862,Priya Singh,39,Mumbai,Current
+CUST00863,Rahul Verma,23,Pune,Savings
+CUST00864,Karan Joshi,28,Mumbai,Savings
+CUST00865,Anjali Mehta,27,Kolkata,Savings
+CUST00866,Karan Gupta,62,Hyderabad,Savings
+CUST00867,Amit Joshi,62,Chennai,Current
+CUST00868,Priya Sharma,33,Kolkata,Current
+CUST00869,Pooja Agarwal,44,Chennai,Savings
+CUST00870,Priya Mehta,65,Mumbai,Savings
+CUST00871,Anjali Gupta,33,Mumbai,Current
+CUST00872,Neha Singh,32,Hyderabad,Current
+CUST00873,Priya Gupta,63,Kolkata,Current
+CUST00874,Anjali Gupta,32,Kolkata,Current
+CUST00875,Rohit Gupta,61,Hyderabad,Savings
+CUST00876,Karan Agarwal,48,New Delhi,Savings
+CUST00877,Pooja Singh,61,Chennai,Current
+CUST00878,Amit Sharma,30,Hyderabad,Savings
+CUST00879,Sneha Mehta,30,Pune,Savings
+CUST00880,Pooja Singh,56,Hyderabad,Savings
+CUST00881,Neha Singh,24,Pune,Savings
+CUST00882,Pooja Agarwal,21,Hyderabad,Current
+CUST00883,Vikas Gupta,36,Bangalore,Current
+CUST00884,Vikas Mehta,61,Bangalore,Savings
+CUST00885,Karan Gupta,63,Kolkata,Current
+CUST00886,Neha Verma,23,Kolkata,Current
+CUST00887,Vikas Verma,25,Pune,Savings
+CUST00888,Sneha Agarwal,30,Kolkata,Current
+CUST00889,Rohit Verma,37,Kolkata,Current
+CUST00890,Pooja Mehta,51,Pune,Savings
+CUST00891,Priya Joshi,33,Pune,Savings
+CUST00892,Rahul Agarwal,52,Kolkata,Current
+CUST00893,Sneha Mehta,58,Bangalore,Current
+CUST00894,Priya Joshi,47,Mumbai,Current
+CUST00895,Karan Singh,27,Bangalore,Savings
+CUST00896,Vikas Agarwal,27,New Delhi,Savings
+CUST00897,Amit Sharma,53,Pune,Current
+CUST00898,Sneha Agarwal,20,Chennai,Current
+CUST00899,Rahul Sharma,45,Mumbai,Current
+CUST00900,Amit Mehta,54,Mumbai,Current
+CUST00901,Neha Verma,38,New Delhi,Savings
+CUST00902,Rahul Gupta,54,Bangalore,Current
+CUST00903,Sneha Sharma,24,Mumbai,Current
+CUST00904,Sneha Verma,33,New Delhi,Current
+CUST00905,Priya Verma,65,Kolkata,Current
+CUST00906,Karan Singh,39,Kolkata,Savings
+CUST00907,Neha Gupta,31,Kolkata,Savings
+CUST00908,Anjali Yadav,36,Kolkata,Savings
+CUST00909,Neha Agarwal,30,Hyderabad,Savings
+CUST00910,Rahul Sharma,51,Chennai,Savings
+CUST00911,Pooja Gupta,38,Pune,Current
+CUST00912,Karan Agarwal,63,Mumbai,Savings
+CUST00913,Rahul Singh,55,Kolkata,Current
+CUST00914,Rohit Sharma,41,Bangalore,Current
+CUST00915,Pooja Yadav,28,Kolkata,Savings
+CUST00916,Rahul Singh,48,Pune,Savings
+CUST00917,Vikas Gupta,25,Hyderabad,Savings
+CUST00918,Vikas Mehta,55,Pune,Savings
+CUST00919,Pooja Gupta,63,Kolkata,Savings
+CUST00920,Rohit Joshi,28,Kolkata,Savings
+CUST00921,Anjali Sharma,23,Kolkata,Current
+CUST00922,Pooja Joshi,27,Pune,Savings
+CUST00923,Priya Singh,35,Kolkata,Current
+CUST00924,Sneha Mehta,50,Hyderabad,Savings
+CUST00925,Rahul Singh,50,Pune,Current
+CUST00926,Vikas Joshi,25,Chennai,Current
+CUST00927,Rahul Sharma,46,Bangalore,Current
+CUST00928,Amit Sharma,50,Chennai,Savings
+CUST00929,Sneha Singh,62,Hyderabad,Savings
+CUST00930,Rohit Verma,63,Bangalore,Savings
+CUST00931,Rahul Agarwal,38,Bangalore,Savings
+CUST00932,Amit Yadav,60,New Delhi,Savings
+CUST00933,Vikas Singh,20,New Delhi,Savings
+CUST00934,Rahul Verma,32,Chennai,Savings
+CUST00935,Amit Gupta,34,New Delhi,Savings
+CUST00936,Neha Mehta,62,New Delhi,Current
+CUST00937,Sneha Gupta,34,Hyderabad,Current
+CUST00938,Anjali Verma,21,New Delhi,Current
+CUST00939,Priya Verma,25,Hyderabad,Savings
+CUST00940,Rohit Mehta,33,Kolkata,Savings
+CUST00941,Sneha Singh,29,New Delhi,Savings
+CUST00942,Anjali Singh,40,Hyderabad,Current
+CUST00943,Sneha Mehta,54,Pune,Savings
+CUST00944,Karan Sharma,19,Mumbai,Current
+CUST00945,Pooja Mehta,47,New Delhi,Current
+CUST00946,Karan Joshi,25,Hyderabad,Current
+CUST00947,Rohit Gupta,35,Kolkata,Current
+CUST00948,Rahul Mehta,37,Mumbai,Current
+CUST00949,Anjali Agarwal,57,Bangalore,Current
+CUST00950,Sneha Sharma,22,New Delhi,Savings
+CUST00951,Amit Joshi,43,Chennai,Current
+CUST00952,Karan Singh,33,Bangalore,Savings
+CUST00953,Sneha Mehta,49,Hyderabad,Current
+CUST00954,Amit Agarwal,24,Kolkata,Current
+CUST00955,Anjali Singh,52,Hyderabad,Savings
+CUST00956,Priya Yadav,20,New Delhi,Savings
+CUST00957,Amit Sharma,36,Hyderabad,Current
+CUST00958,Karan Sharma,46,Kolkata,Savings
+CUST00959,Priya Verma,20,Pune,Current
+CUST00960,Neha Sharma,46,Kolkata,Savings
+CUST00961,Anjali Singh,28,Bangalore,Current
+CUST00962,Pooja Mehta,39,Kolkata,Current
+CUST00963,Anjali Sharma,49,New Delhi,Savings
+CUST00964,Rahul Sharma,47,Mumbai,Current
+CUST00965,Sneha Yadav,58,Chennai,Savings
+CUST00966,Vikas Agarwal,44,Bangalore,Current
+CUST00967,Rahul Mehta,53,Mumbai,Current
+CUST00968,Sneha Gupta,39,Chennai,Savings
+CUST00969,Rahul Verma,38,Pune,Savings
+CUST00970,Amit Verma,25,New Delhi,Savings
+CUST00971,Pooja Sharma,48,Kolkata,Savings
+CUST00972,Vikas Yadav,28,Pune,Savings
+CUST00973,Neha Agarwal,59,Pune,Current
+CUST00974,Neha Verma,19,New Delhi,Current
+CUST00975,Priya Gupta,36,Pune,Savings
+CUST00976,Vikas Gupta,57,Chennai,Savings
+CUST00977,Karan Sharma,48,Kolkata,Savings
+CUST00978,Vikas Agarwal,18,New Delhi,Savings
+CUST00979,Karan Agarwal,61,New Delhi,Savings
+CUST00980,Neha Singh,27,Kolkata,Savings
+CUST00981,Karan Mehta,43,Mumbai,Current
+CUST00982,Amit Mehta,31,Chennai,Savings
+CUST00983,Priya Singh,34,New Delhi,Current
+CUST00984,Rahul Sharma,21,Hyderabad,Savings
+CUST00985,Amit Singh,22,Hyderabad,Savings
+CUST00986,Karan Sharma,39,New Delhi,Current
+CUST00987,Priya Sharma,45,Chennai,Savings
+CUST00988,Pooja Sharma,31,Mumbai,Savings
+CUST00989,Priya Singh,49,Kolkata,Current
+CUST00990,Priya Singh,64,Hyderabad,Savings
+CUST00991,Rohit Singh,42,Bangalore,Savings
+CUST00992,Anjali Sharma,19,Bangalore,Savings
+CUST00993,Rohit Mehta,26,Bangalore,Current
+CUST00994,Amit Yadav,42,Hyderabad,Current
+CUST00995,Anjali Sharma,52,Pune,Savings
+CUST00996,Karan Mehta,32,New Delhi,Savings
+CUST00997,Karan Yadav,54,Chennai,Savings
+CUST00998,Amit Joshi,52,Pune,Savings
+CUST00999,Rahul Sharma,51,Chennai,Savings
+CUST01000,Vikas Joshi,49,Mumbai,Current

@@ -1,0 +1,20 @@
+-- Total Customers:-
+The dataset contains a total number of customers, which represents the overall customer base of the business.
+
+-- Total Credit Amount:-
+The total credit transactions indicate the overall inflow of money into customer accounts, reflecting deposits or income patterns.
+
+-- Top 10 Customers by Debit Spending:
+The top 10 customers contribute the highest debit spending, showing that a small group of customers drives a significant portion of total expenses.
+
+-- Spending by Merchant Category:-
+Certain merchant categories dominate customer spending, indicating key areas where customers spend the most money.
+
+-- Transactions by Account Type:-
+Different account types show varying transaction volumes, suggesting differences in customer activity levels across account categories.
+
+-- Top 15 Customers by Balance:-
+The top 15 customers hold the highest account balances, highlighting high-value customers who may be important for retention strategies.
+
+-- Revenue by City:-
+The top 5 cities generate the highest revenue, indicating strong customer activity and potential key markets for the business.
